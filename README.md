@@ -1,50 +1,80 @@
-# Welcome to your Expo app 👋
+# Meu Catálogo Musical
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+Este projeto é um catálogo de músicas feito em React Native (compatível com React Native Web), exibindo informações de um álbum e permitindo abrir links externos para cada música.
 
-## Get started
+## Funcionalidades
 
-1. Install dependencies
+- Exibe capa, nome do artista e nome do álbum.
+- Lista de músicas com título, subtítulo e ano.
+- Botão "Reproduzir" para cada música, que abre o link externo (YouTube, Spotify, etc).
 
-   ```bash
+## Pré-requisitos
+
+- Node.js instalado
+- Yarn ou npm
+- React Native ou ambiente React Native Web
+
+## Instalação
+
+1. Clone o repositório:
+   ```
+   git clone https://github.com/seu-usuario/meu-catalogo.git
+   ```
+2. Instale as dependências:
+   ```
    npm install
    ```
-
-2. Start the app
-
-   ```bash
-   npx expo start
+   ou
+   ```
+   yarn
    ```
 
-In the output, you'll find options to open the app in a
+## Estrutura dos dados
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+O arquivo `catalogo.json` deve conter os dados das músicas, por exemplo:
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
-
-```bash
-npm run reset-project
+```json
+[
+  {
+    "id": 1,
+    "titulo": "Música 1",
+    "subtitulo": "Subtítulo 1",
+    "ano": 2023,
+    "link": "https://www.youtube.com/watch?v=abc123"
+  },
+  {
+    "id": 2,
+    "titulo": "Música 2",
+    "subtitulo": "Subtítulo 2",
+    "ano": 2024,
+    "link": "https://www.youtube.com/watch?v=def456"
+  }
+]
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+Coloque a imagem do álbum em `assets/album.jpg`.
 
-## Learn more
+## Como rodar
 
-To learn more about developing your project with Expo, look at the following resources:
+- Para React Native Web:
+  ```
+  npm start
+  ```
+- Para React Native (mobile):
+  ```
+  npx react-native run-android
+  ```
+  ou
+  ```
+  npx react-native run-ios
+  ```
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+## Personalização
 
-## Join the community
+- Edite o arquivo `catalogo.json` para adicionar ou remover músicas.
+- Troque a imagem do álbum em `assets/album.jpg`.
+- Edite os nomes do artista e álbum diretamente no componente.
 
-Join our community of developers creating universal apps.
+## Licença
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+MIT
